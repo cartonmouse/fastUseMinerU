@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+output/*/auto/*_origin.pdf
+papers-output/
+uv.lock
+
+# iSafetyBench — exclude to avoid "Filename too long" on Windows; keep only Attention sample
+output/Abdullah 等 - 2025 - iSafetyBench A video-language benchmark for safety in industrial environment/
